@@ -5,6 +5,7 @@ export const CURRENT_PANEL_AGENT_IDS = new Set([
   "9d80b227-f5b1-4b24-ac94-b23c14ec64f0", // Maylla
   "fc88fff8-3e5b-4504-b17d-090be0b50147", // Auxiliar - Sup
   "ab9f6961-245b-47f2-9fbb-0591f1f7581d", // Junior (Julio Cesar)
+  "40d29b5f-2d4e-4fe6-8c41-905d86417143", // Heloa
 ]);
 
 export type PanelPeriod = { from: string | null; to: string | null };
@@ -33,7 +34,7 @@ function hasActivity(rows: readonly PanelActivity[], key: "id_agente" | "id_unid
 export function isAgentVisible(id: string, rows: readonly PanelActivity[], period: PanelPeriod, now = new Date()): boolean {
   return historicalPeriod(period, now)
     ? hasActivity(rows, "id_agente", id, period)
-    : CURRENT_PANEL_AGENT_IDS.has(id);
+    : CURRENT_PANEL_AGENT_IDS.has(id) || hasActivity(rows, "id_agente", id, period);
 }
 
 export function isUnitVisible(unit: { id: string; nome: string }, rows: readonly PanelActivity[], period: PanelPeriod, now = new Date()): boolean {

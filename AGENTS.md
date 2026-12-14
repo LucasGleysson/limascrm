@@ -2,4 +2,5 @@
 - App contexts (Role, Lead, Theme) are cached on globalThis; why: hot reloads created duplicate contexts and blanked the app.
 - Saved lead edits broadcast a "lead-updated" window event; the detail sheet, useScopedLeads and useGlobalLeadSearch patch their rows from it. Why: leads outside LeadContext looked unsaved.
 - Panel visibility is centralized in panelVisibility and applied after aggregation, never to metric source rows; why: hidden names must not change totals or historical counts.
+- Current panel agent visibility includes the designated team or agents with entry, appointment or check-in activity in the selected period; historical visibility requires activity. Why: newly registered agents must not disappear from reports.
 - Historical panel presence uses a cached, paginated projection independent of lead context and KPIs; why: old entries with later appointments can fall outside the context window but must restore historical names.

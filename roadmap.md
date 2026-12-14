@@ -2,3 +2,5 @@
 - [x] Manter nomes históricos somente nos períodos com registros.
 - [x] Conferir métricas, testar regras e verificar painéis com sessão autenticada do gestor.
 - [x] Confirmar qual conta pertence ao Junior: Julio Cesar.
+- [x] Liberar Heloa e agentes com atividade no período nas listas compartilhadas, preservando totais.
+- [x] Testar visibilidade atual, relatório diário e histórico: 9 testes passaram; gestor e supervisor conferidos no navegador com dados simulados, sem sessão real.
