@@ -21,6 +21,7 @@ export type Database = {
           id_agente: string
           id_unidade: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -49,6 +50,7 @@ export type Database = {
           numero: number
           tipo: string
         }
+        ComputedFields: never
         Insert: {
           concluido?: boolean
           created_at?: string
@@ -122,6 +124,7 @@ export type Database = {
           valor_servico: number | null
           visitas_loja: number
         }
+        ComputedFields: never
         Insert: {
           checkin?: string | null
           checkout?: string | null
@@ -206,6 +209,7 @@ export type Database = {
           meta_carros: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -241,6 +245,7 @@ export type Database = {
           meta_carros: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -277,6 +282,7 @@ export type Database = {
           unidade_padrao: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           cargo?: Database["public"]["Enums"]["app_role"]
           created_at?: string
@@ -305,6 +311,7 @@ export type Database = {
           nome: string
           ordem: number | null
         }
+        ComputedFields: never
         Insert: {
           ativa?: boolean
           created_at?: string
@@ -327,6 +334,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
